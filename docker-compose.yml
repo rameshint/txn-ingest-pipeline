@@ -89,7 +89,28 @@ services:
         condition: service_healthy
       postgres:
         condition: service_healthy
-        
+  
+  api:
+    build: ./services/api
+    container_name: txn-api
+    restart: unless-stopped
+    env_file:
+      - ./services/api/.env
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build: ./services/frontend
+    container_name: txn-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+      
 volumes:
   pg_data:
   kafka_data:

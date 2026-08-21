@@ -13,7 +13,7 @@ SFTP_PORT = 2222
 SFTP_USER = os.getenv("SFTP_USER")
 SFTP_PASSWORD = os.getenv("SFTP_PASSWORD")
 
-local_filename = "sample_transactions_20260821.xlsx"
+local_filename = "sample_transactions_20260822.xlsx"
 remote_path = f"upload/{local_filename}"
 
 logging.basicConfig(level=logging.INFO, format="[uploader] %(asctime)s %(message)s")
