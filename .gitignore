@@ -1,0 +1,55 @@
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+*.egg
+pip-log.txt
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+dist/
+build/
+
+# --- Docker ---
+*.pid
+
+# --- Local data / sample files ---
+sftp-data/
+*.xlsx
+!**/sample_data/*.xlsx
+
+# --- Postgres / DB dumps ---
+*.sql.bak
+*.dump
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
